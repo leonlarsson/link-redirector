@@ -32,4 +32,8 @@ export default [
   { paths: ["/http", "/trash"], url: "https://httpraccoons.com" },
   { paths: ["/joy"], url: "https://joy.leonlarsson.com" },
   { paths: ["/bfvmenu"], url: "https://bfvmenu.leonlarsson.com/" },
+  { paths: ["/kaj"], url: "https://github.com/leonlarsson/omarchy-kaj" },
+  { paths: ["/tfl"], url: "https://github.com/leonlarsson/the-finals-leaderboard" },
+  { paths: ["/tf-api"], url: "https://github.com/leonlarsson/the-finals-api" },
+  { paths: ["/tse"], url: "https://github.com/leonlarsson/truck-save-editor" },
 ] satisfies RedirectLink[];
