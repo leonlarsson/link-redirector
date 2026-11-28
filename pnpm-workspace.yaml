@@ -1,0 +1,6 @@
+# Only install package versions published at least 1 week ago (in minutes)
+minimumReleaseAge: 10080
+
+allowBuilds:
+  esbuild: true
+  workerd: true
